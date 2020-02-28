@@ -17,13 +17,6 @@ Do be able to run the current version of the application within eclipse, one has
 
 5. Run the application by clicking on the green arrow.
 
-To be able to build a runnable JAR file one has to follow the steps listed below (be aware that this is just a workaround and will be adjusted in the future).
-# Build JAR file (WORKAROUND)
-Within the project a build.fxbuild is located. This file can be used to create an Ant build.xml, which then can be further configured. In more detail, one needs to set the right JRE (jdk-12.0.1).
-
-After this, the path of the ant-javafx.jar and jfxrt.jar has to be changed to point to the right directory (the paths  vary, i.e. one has to find the right local directory beforehand).
-
-![grafik](https://user-images.githubusercontent.com/38192736/69913310-71e76100-1436-11ea-8780-e229b5b0d2ca.png)
-
-Finally, the ant build can be executed and a runnable JAR file is created.
+# Build JAR file
+Building JAR file was adjusted and can now be done using Maven clean install, i.e., right-click the project Run As... -> Maven clean and then Run As... -> Maven install. This should create an executable JAR file within the target folder.
 
