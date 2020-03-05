@@ -1,5 +1,8 @@
 Welcome to the MINERfulGUI wiki!
 
+# Runnable Jar
+A runnable jar file can be downloaded under the this link: https://github.com/haasd/MINERfulGUI/releases/tag/v0.1.2-alpha
+
 # Setup
 Do be able to run the current version of the application within eclipse, one has to perform the following steps.
 
